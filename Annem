@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anneler Günü 💐</title>
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ffe4ec,#fff5f7);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:100vh;
+}
+.container{
+  text-align:center;
+  padding:20px;
+  max-width:400px;
+  background:white;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+h1{
+  color:#e91e63;
+}
+p{
+  color:#555;
+}
+button{
+  padding:12px 20px;
+  border:none;
+  background:#e91e63;
+  color:white;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  margin-top:10px;
+}
+button:hover{
+  background:#d81b60;
+}
+.message{
+  margin-top:20px;
+  font-size:18px;
+  color:#c2185b;
+  min-height:30px;
+}
+</style>
+</head>
+<body><div class="container">
+  <h1>💐 Anneler Günü Kutlu Olsun 💐</h1>
+  <p>Bu siteyi senin için hazırladım anne ❤️</p><button onclick="showMessage()">Sürpriz Mesaj 💌</button>
+
+  <div class="message" id="message"></div>
+</div><script>
+const messages = [
+  "Sen benim en değerli varlıksın ❤️",
+  "İyi ki varsın anne 🌸",
+  "Dünyanın en güzel annesi sensin 😊",
+  "Her şey için teşekkür ederim ❤️",
+  "Seni çok seviyorum 💐"
+];
+
+function showMessage(){
+  const random = messages[Math.floor(Math.random() * messages.length)];
+  document.getElementById("message").innerText = random;
+}
+</script></body>
+</html>
